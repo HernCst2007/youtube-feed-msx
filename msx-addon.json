@@ -1,0 +1,28 @@
+{
+  "name": "YouTube Feed",
+  "version": "1.0.0",
+  "description": "Feed completo do YouTube baseado na conta do usuário",
+  "author": "Seu Nome",
+  "type": "feed",
+  "icon": "https://raw.githubusercontent.com/SEU_USER/youtube-feed-msx/main/icon.png",
+  "endpoint": "https://raw.githubusercontent.com/SEU_USER/youtube-feed-msx/main/feed.json",
+  "config": {
+    "api_key": {
+      "type": "text",
+      "label": "YouTube API Key",
+      "required": true
+    },
+    "client_id": {
+      "type": "text",
+      "label": "OAuth Client ID",
+      "required": true
+    },
+    "client_secret": {
+      "type": "password",
+      "label": "OAuth Client Secret",
+      "required": true
+    }
+  },
+  "refresh_interval": 300,
+  "cache_ttl": 60
+}

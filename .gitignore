@@ -1,6 +1,7 @@
 client_secret.json
 token.json
-feed.json
+
+config.json
 __pycache__/
 *.pyc
 .venv/
